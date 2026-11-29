@@ -1,7 +1,7 @@
 {
   "liga": "Oberfranken 2026/27 – Staffel 211415",
   "team": "Dart Lions Gräfenberg III",
-  "stand": "2026-11-28T21:35+00:00",
+  "stand": "2026-11-29T10:57+00:00",
   "quelle": "https://bdv-dart.liga.nu/cgi-bin/WebObjects/nuLigaDARTDE.woa/wa/groupPage?championship=OFr+2026%2F27&group=211415",
   "rows": [
     {
@@ -18,18 +18,6 @@
     },
     {
       "platz": 2,
-      "team": "SV Hetzles II",
-      "begegnungen": "4",
-      "siege": "3",
-      "unentschieden": "0",
-      "niederlagen": "1",
-      "spiele": "43:29",
-      "differenz": "+14",
-      "legs": "147:127",
-      "punkte": "6:2"
-    },
-    {
-      "platz": 3,
       "team": "Bollnberch Bomber Maigisch II",
       "begegnungen": "4",
       "siege": "3",
@@ -41,6 +29,18 @@
       "punkte": "6:2"
     },
     {
+      "platz": 3,
+      "team": "SV Hetzles II",
+      "begegnungen": "5",
+      "siege": "3",
+      "unentschieden": "0",
+      "niederlagen": "2",
+      "spiele": "50:40",
+      "differenz": "+10",
+      "legs": "179:166",
+      "punkte": "6:4"
+    },
+    {
       "platz": 4,
       "team": "Spickersportclub Pinzberg",
       "begegnungen": "4",
@@ -49,7 +49,7 @@
       "niederlagen": "2",
       "spiele": "40:32",
       "differenz": "+8",
-      "legs": "111:91",
+      "legs": "153:124",
       "punkte": "4:4"
     },
     {
@@ -61,7 +61,7 @@
       "niederlagen": "2",
       "spiele": "32:40",
       "differenz": "-8",
-      "legs": "104:104",
+      "legs": "137:146",
       "punkte": "4:4"
     },
     {
@@ -91,14 +91,14 @@
     {
       "platz": 8,
       "team": "DC Full Bulls Neunkirchen",
-      "begegnungen": "4",
-      "siege": "0",
+      "begegnungen": "5",
+      "siege": "1",
       "unentschieden": "0",
       "niederlagen": "4",
-      "spiele": "22:50",
-      "differenz": "-28",
-      "legs": "101:169",
-      "punkte": "0:8"
+      "spiele": "33:57",
+      "differenz": "-24",
+      "legs": "140:201",
+      "punkte": "2:8"
     }
   ]
 }
