@@ -2,14 +2,14 @@
   "team": "Dart Lions Gräfenberg II",
   "liga": "4. Bezirksliga Oberfranken F",
   "saison": "2026/27",
-  "stand": "2026-11-30T08:35+00:00",
+  "stand": "2026-12-02T03:58+00:00",
   "quelle": "https://bdv-dart.liga.nu/cgi-bin/WebObjects/nuLigaDARTDE.woa/wa/teamPortrait?teamtable=1528109&championship=OFr+2026%2F27&group=211414",
   "naechstes_spiel": {
-    "datum": "04.12.2026",
-    "datum_iso": "2026-12-04",
-    "uhrzeit": "20:00",
-    "heim": "Dart Lions Gräfenberg II",
-    "gast": "Red Steelers Burk"
+    "datum": "19.12.2026",
+    "datum_iso": "2026-12-19",
+    "uhrzeit": "18:00",
+    "heim": "SpVgg Reuth e.V.",
+    "gast": "Dart Lions Gräfenberg II"
   },
   "spiele": [
     {
