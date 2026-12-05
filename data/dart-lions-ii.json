@@ -1,7 +1,7 @@
 {
   "liga": "4. Bezirksliga Oberfranken F",
   "team": "Dart Lions Gräfenberg II",
-  "stand": "2026-12-05T10:36+00:00",
+  "stand": "2026-12-05T18:56+00:00",
   "quelle": "https://bdv-dart.liga.nu/cgi-bin/WebObjects/nuLigaDARTDE.woa/wa/groupPage?championship=OFr+2026%2F27&group=211414",
   "rows": [
     {
@@ -31,29 +31,17 @@
     {
       "platz": 3,
       "team": "Blue Bulls SV Walsdorf III",
-      "begegnungen": "4",
-      "siege": "2",
+      "begegnungen": "5",
+      "siege": "3",
       "unentschieden": "1",
       "niederlagen": "1",
-      "spiele": "40:32",
-      "differenz": "+8",
-      "legs": "159:126",
-      "punkte": "5:3"
+      "spiele": "52:38",
+      "differenz": "+14",
+      "legs": "200:159",
+      "punkte": "7:3"
     },
     {
       "platz": 4,
-      "team": "DJK \"Creek Steelers\" Wimmelbach III",
-      "begegnungen": "4",
-      "siege": "2",
-      "unentschieden": "1",
-      "niederlagen": "1",
-      "spiele": "38:34",
-      "differenz": "+4",
-      "legs": "147:126",
-      "punkte": "5:3"
-    },
-    {
-      "platz": 5,
       "team": "TSV Hirschaid e.V. - The Deers IV",
       "begegnungen": "5",
       "siege": "2",
@@ -62,6 +50,18 @@
       "spiele": "47:43",
       "differenz": "+4",
       "legs": "187:179",
+      "punkte": "5:5"
+    },
+    {
+      "platz": 5,
+      "team": "DJK \"Creek Steelers\" Wimmelbach III",
+      "begegnungen": "5",
+      "siege": "2",
+      "unentschieden": "1",
+      "niederlagen": "2",
+      "spiele": "44:46",
+      "differenz": "-2",
+      "legs": "180:167",
       "punkte": "5:5"
     },
     {
