@@ -1,7 +1,7 @@
 {
   "liga": "4. Bezirksliga Oberfranken F",
   "team": "Dart Lions Gräfenberg II",
-  "stand": "2026-12-04T19:50+00:00",
+  "stand": "2026-12-05T02:06+00:00",
   "quelle": "https://bdv-dart.liga.nu/cgi-bin/WebObjects/nuLigaDARTDE.woa/wa/groupPage?championship=OFr+2026%2F27&group=211414",
   "rows": [
     {
@@ -55,14 +55,14 @@
     {
       "platz": 5,
       "team": "TSV Hirschaid e.V. - The Deers IV",
-      "begegnungen": "4",
-      "siege": "1",
+      "begegnungen": "5",
+      "siege": "2",
       "unentschieden": "1",
       "niederlagen": "2",
-      "spiele": "36:36",
-      "differenz": "0",
-      "legs": "147:148",
-      "punkte": "3:5"
+      "spiele": "47:43",
+      "differenz": "+4",
+      "legs": "187:179",
+      "punkte": "5:5"
     },
     {
       "platz": 6,
@@ -91,14 +91,14 @@
     {
       "platz": 8,
       "team": "SpVgg Reuth e.V.",
-      "begegnungen": "4",
+      "begegnungen": "5",
       "siege": "0",
       "unentschieden": "1",
-      "niederlagen": "3",
-      "spiele": "24:48",
-      "differenz": "-24",
-      "legs": "107:165",
-      "punkte": "1:7"
+      "niederlagen": "4",
+      "spiele": "31:59",
+      "differenz": "-28",
+      "legs": "138:205",
+      "punkte": "1:9"
     }
   ]
 }

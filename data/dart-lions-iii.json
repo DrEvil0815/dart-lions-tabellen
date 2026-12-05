@@ -1,20 +1,20 @@
 {
   "liga": "Oberfranken 2026/27 – Staffel 211415",
   "team": "Dart Lions Gräfenberg III",
-  "stand": "2026-12-04T19:50+00:00",
+  "stand": "2026-12-05T02:06+00:00",
   "quelle": "https://bdv-dart.liga.nu/cgi-bin/WebObjects/nuLigaDARTDE.woa/wa/groupPage?championship=OFr+2026%2F27&group=211415",
   "rows": [
     {
       "platz": 1,
       "team": "Dartclub Steinbach",
-      "begegnungen": "4",
-      "siege": "4",
+      "begegnungen": "5",
+      "siege": "5",
       "unentschieden": "0",
       "niederlagen": "0",
-      "spiele": "60:12",
-      "differenz": "+48",
+      "spiele": "76:14",
+      "differenz": "+62",
       "legs": "195:65",
-      "punkte": "8:0"
+      "punkte": "10:0"
     },
     {
       "platz": 2,
@@ -42,18 +42,6 @@
     },
     {
       "platz": 4,
-      "team": "Spickersportclub Pinzberg",
-      "begegnungen": "4",
-      "siege": "2",
-      "unentschieden": "0",
-      "niederlagen": "2",
-      "spiele": "40:32",
-      "differenz": "+8",
-      "legs": "153:124",
-      "punkte": "4:4"
-    },
-    {
-      "platz": 5,
       "team": "DC Gallier Pettensiedel",
       "begegnungen": "4",
       "siege": "2",
@@ -63,6 +51,18 @@
       "differenz": "-8",
       "legs": "137:146",
       "punkte": "4:4"
+    },
+    {
+      "platz": 5,
+      "team": "Spickersportclub Pinzberg",
+      "begegnungen": "5",
+      "siege": "2",
+      "unentschieden": "0",
+      "niederlagen": "3",
+      "spiele": "42:48",
+      "differenz": "-6",
+      "legs": "153:124",
+      "punkte": "4:6"
     },
     {
       "platz": 6,

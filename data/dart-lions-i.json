@@ -1,7 +1,7 @@
 {
   "liga": "4. Bezirksliga Oberfranken G",
   "team": "Dart Lions Gräfenberg",
-  "stand": "2026-12-04T19:50+00:00",
+  "stand": "2026-12-05T02:06+00:00",
   "quelle": "https://bdv-dart.liga.nu/cgi-bin/WebObjects/nuLigaDARTDE.woa/wa/groupPage?championship=OFr+2026%2F27&group=211419",
   "rows": [
     {
@@ -19,41 +19,29 @@
     {
       "platz": 2,
       "team": "Bollnberch Bomber Maigisch",
-      "begegnungen": "5",
-      "siege": "5",
+      "begegnungen": "6",
+      "siege": "6",
       "unentschieden": "0",
       "niederlagen": "0",
-      "spiele": "70:20",
-      "differenz": "+50",
-      "legs": "228:90",
-      "punkte": "10:0"
+      "spiele": "82:26",
+      "differenz": "+56",
+      "legs": "270:115",
+      "punkte": "12:0"
     },
     {
       "platz": 3,
-      "team": "DJK-SpVgg Effeltrich III",
-      "begegnungen": "5",
-      "siege": "3",
-      "unentschieden": "1",
-      "niederlagen": "1",
-      "spiele": "62:28",
-      "differenz": "+34",
-      "legs": "208:107",
-      "punkte": "7:3"
+      "team": "Spickersportclub Pinzberg  II",
+      "begegnungen": "7",
+      "siege": "5",
+      "unentschieden": "0",
+      "niederlagen": "2",
+      "spiele": "84:42",
+      "differenz": "+42",
+      "legs": "294:164",
+      "punkte": "10:4"
     },
     {
       "platz": 4,
-      "team": "Spickersportclub Pinzberg  II",
-      "begegnungen": "6",
-      "siege": "4",
-      "unentschieden": "0",
-      "niederlagen": "2",
-      "spiele": "70:38",
-      "differenz": "+32",
-      "legs": "246:144",
-      "punkte": "8:4"
-    },
-    {
-      "platz": 5,
       "team": "DJK Walberla Bulls Schlaifhausen II",
       "begegnungen": "6",
       "siege": "3",
@@ -65,16 +53,28 @@
       "punkte": "7:5"
     },
     {
+      "platz": 5,
+      "team": "DJK-SpVgg Effeltrich III",
+      "begegnungen": "6",
+      "siege": "3",
+      "unentschieden": "1",
+      "niederlagen": "2",
+      "spiele": "68:40",
+      "differenz": "+28",
+      "legs": "233:149",
+      "punkte": "7:5"
+    },
+    {
       "platz": 6,
       "team": "Dart Lions Gräfenberg",
-      "begegnungen": "5",
+      "begegnungen": "6",
       "siege": "3",
       "unentschieden": "0",
-      "niederlagen": "2",
-      "spiele": "54:36",
-      "differenz": "+18",
-      "legs": "192:121",
-      "punkte": "6:4"
+      "niederlagen": "3",
+      "spiele": "58:50",
+      "differenz": "+8",
+      "legs": "212:169",
+      "punkte": "6:6"
     },
     {
       "platz": 7,
