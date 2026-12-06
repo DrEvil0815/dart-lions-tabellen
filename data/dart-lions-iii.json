@@ -1,7 +1,7 @@
 {
   "liga": "Oberfranken 2026/27 – Staffel 211415",
   "team": "Dart Lions Gräfenberg III",
-  "stand": "2026-12-06T00:48+00:00",
+  "stand": "2026-12-06T08:17+00:00",
   "quelle": "https://bdv-dart.liga.nu/cgi-bin/WebObjects/nuLigaDARTDE.woa/wa/groupPage?championship=OFr+2026%2F27&group=211415",
   "rows": [
     {
@@ -19,14 +19,14 @@
     {
       "platz": 2,
       "team": "Bollnberch Bomber Maigisch II",
-      "begegnungen": "4",
+      "begegnungen": "5",
       "siege": "3",
-      "unentschieden": "0",
+      "unentschieden": "1",
       "niederlagen": "1",
-      "spiele": "38:34",
+      "spiele": "47:43",
       "differenz": "+4",
-      "legs": "137:137",
-      "punkte": "6:2"
+      "legs": "176:172",
+      "punkte": "7:3"
     },
     {
       "platz": 3,
@@ -43,14 +43,14 @@
     {
       "platz": 4,
       "team": "DC Gallier Pettensiedel",
-      "begegnungen": "4",
+      "begegnungen": "5",
       "siege": "2",
-      "unentschieden": "0",
+      "unentschieden": "1",
       "niederlagen": "2",
-      "spiele": "32:40",
+      "spiele": "41:49",
       "differenz": "-8",
-      "legs": "137:146",
-      "punkte": "4:4"
+      "legs": "172:185",
+      "punkte": "5:5"
     },
     {
       "platz": 5,
