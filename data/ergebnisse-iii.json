@@ -2,16 +2,25 @@
   "team": "Dart Lions Gräfenberg III",
   "liga": "4. Bezirksliga Oberfranken H",
   "saison": "2026/27",
-  "stand": "2026-12-05T18:56+00:00",
+  "stand": "2026-12-06T00:48+00:00",
   "quelle": "https://bdv-dart.liga.nu/cgi-bin/WebObjects/nuLigaDARTDE.woa/wa/teamPortrait?teamtable=1528157&championship=OFr+2026%2F27&group=211415",
   "naechstes_spiel": {
-    "datum": "05.12.2026",
-    "datum_iso": "2026-12-05",
-    "uhrzeit": "20:00\n            \n             v",
-    "heim": "DJK \"Creek Steelers\" Wimmelbach IV",
-    "gast": "Dart Lions Gräfenberg III"
+    "datum": "22.01.2027",
+    "datum_iso": "2027-01-22",
+    "uhrzeit": "20:00",
+    "heim": "Dart Lions Gräfenberg III",
+    "gast": "DC Full Bulls Neunkirchen"
   },
   "spiele": [
+    {
+      "datum": "05.12.2026",
+      "datum_iso": "2026-12-05",
+      "uhrzeit": "20:00\n            \n             v",
+      "heim": "DJK \"Creek Steelers\" Wimmelbach IV",
+      "gast": "Dart Lions Gräfenberg III",
+      "ergebnis": "9:9",
+      "spielbericht": "https://bdv-dart.liga.nu/cgi-bin/WebObjects/nuLigaDARTDE.woa/wa/groupMeetingReport?meeting=6106688&championship=OFr+2026%2F27&group=211415"
+    },
     {
       "datum": "21.11.2026",
       "datum_iso": "2026-11-21",

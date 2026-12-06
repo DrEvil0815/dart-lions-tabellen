@@ -1,35 +1,23 @@
 {
   "liga": "4. Bezirksliga Oberfranken F",
   "team": "Dart Lions Gräfenberg II",
-  "stand": "2026-12-05T18:56+00:00",
+  "stand": "2026-12-06T00:48+00:00",
   "quelle": "https://bdv-dart.liga.nu/cgi-bin/WebObjects/nuLigaDARTDE.woa/wa/groupPage?championship=OFr+2026%2F27&group=211414",
   "rows": [
     {
       "platz": 1,
       "team": "Dart Warriors FC Pommersfelden III",
-      "begegnungen": "4",
-      "siege": "3",
+      "begegnungen": "5",
+      "siege": "4",
       "unentschieden": "1",
       "niederlagen": "0",
-      "spiele": "42:30",
-      "differenz": "+12",
-      "legs": "153:129",
-      "punkte": "7:1"
+      "spiele": "52:38",
+      "differenz": "+14",
+      "legs": "190:162",
+      "punkte": "9:1"
     },
     {
       "platz": 2,
-      "team": "Hopfen Spiggerer Hallerndorf III",
-      "begegnungen": "4",
-      "siege": "3",
-      "unentschieden": "0",
-      "niederlagen": "1",
-      "spiele": "44:28",
-      "differenz": "+16",
-      "legs": "160:127",
-      "punkte": "6:2"
-    },
-    {
-      "platz": 3,
       "team": "Blue Bulls SV Walsdorf III",
       "begegnungen": "5",
       "siege": "3",
@@ -39,6 +27,18 @@
       "differenz": "+14",
       "legs": "200:159",
       "punkte": "7:3"
+    },
+    {
+      "platz": 3,
+      "team": "Hopfen Spiggerer Hallerndorf III",
+      "begegnungen": "5",
+      "siege": "3",
+      "unentschieden": "0",
+      "niederlagen": "2",
+      "spiele": "52:38",
+      "differenz": "+14",
+      "legs": "193:164",
+      "punkte": "6:4"
     },
     {
       "platz": 4,

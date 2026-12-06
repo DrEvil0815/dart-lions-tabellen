@@ -1,7 +1,7 @@
 {
   "liga": "Oberfranken 2026/27 – Staffel 211415",
   "team": "Dart Lions Gräfenberg III",
-  "stand": "2026-12-05T18:56+00:00",
+  "stand": "2026-12-06T00:48+00:00",
   "quelle": "https://bdv-dart.liga.nu/cgi-bin/WebObjects/nuLigaDARTDE.woa/wa/groupPage?championship=OFr+2026%2F27&group=211415",
   "rows": [
     {
@@ -67,26 +67,26 @@
     {
       "platz": 6,
       "team": "Dart Lions Gräfenberg III",
-      "begegnungen": "4",
+      "begegnungen": "5",
       "siege": "1",
-      "unentschieden": "0",
+      "unentschieden": "1",
       "niederlagen": "3",
-      "spiele": "28:44",
+      "spiele": "37:53",
       "differenz": "-16",
-      "legs": "115:158",
-      "punkte": "2:6"
+      "legs": "156:194",
+      "punkte": "3:7"
     },
     {
       "platz": 7,
       "team": "DJK \"Creek Steelers\" Wimmelbach IV",
-      "begegnungen": "4",
+      "begegnungen": "5",
       "siege": "1",
-      "unentschieden": "0",
+      "unentschieden": "1",
       "niederlagen": "3",
-      "spiele": "25:47",
+      "spiele": "34:56",
       "differenz": "-22",
-      "legs": "106:165",
-      "punkte": "2:6"
+      "legs": "142:206",
+      "punkte": "3:7"
     },
     {
       "platz": 8,
