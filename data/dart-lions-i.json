@@ -1,7 +1,7 @@
 {
   "liga": "4. Bezirksliga Oberfranken G",
   "team": "Dart Lions Gräfenberg",
-  "stand": "2026-12-11T11:55+00:00",
+  "stand": "2026-12-12T05:15+00:00",
   "quelle": "https://bdv-dart.liga.nu/cgi-bin/WebObjects/nuLigaDARTDE.woa/wa/groupPage?championship=OFr+2026%2F27&group=211419",
   "rows": [
     {
@@ -54,27 +54,27 @@
     },
     {
       "platz": 5,
-      "team": "DJK-SpVgg Effeltrich III",
-      "begegnungen": "6",
-      "siege": "3",
-      "unentschieden": "1",
-      "niederlagen": "2",
-      "spiele": "68:40",
-      "differenz": "+28",
-      "legs": "233:149",
-      "punkte": "7:5"
+      "team": "Dart Lions Gräfenberg",
+      "begegnungen": "7",
+      "siege": "4",
+      "unentschieden": "0",
+      "niederlagen": "3",
+      "spiele": "68:58",
+      "differenz": "+10",
+      "legs": "248:205",
+      "punkte": "8:6"
     },
     {
       "platz": 6,
-      "team": "Dart Lions Gräfenberg",
-      "begegnungen": "6",
+      "team": "DJK-SpVgg Effeltrich III",
+      "begegnungen": "7",
       "siege": "3",
-      "unentschieden": "0",
+      "unentschieden": "1",
       "niederlagen": "3",
-      "spiele": "58:50",
-      "differenz": "+8",
-      "legs": "212:169",
-      "punkte": "6:6"
+      "spiele": "76:50",
+      "differenz": "+26",
+      "legs": "269:185",
+      "punkte": "7:7"
     },
     {
       "platz": 7,
