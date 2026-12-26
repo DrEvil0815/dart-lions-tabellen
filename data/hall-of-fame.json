@@ -1,11 +1,11 @@
 {
-  "stand": "2026-12-25T23:31+00:00",
+  "stand": "2026-12-26T05:23+00:00",
   "quelle": "https://www.darthelfer.de/api/public/eventoperator/7a088d28-63ee-49ac-a1fc-fe726056ddbe",
   "erkannte_competitions": 45,
   "ausgewertete_competitions": 45,
   "finals_erkannt": 45,
   "historisch_ergaenzte_platzierungen": 3,
-  "spielerprofile": 120,
+  "spielerprofile": 119,
   "fehleranzahl": 0,
   "unbekannte_highfinish_formate": 0,
   "moegliche_doppelprofile": [],
@@ -1014,7 +1014,7 @@
         "podiumsplaetze": 0
       },
       {
-        "name": "Markus Dorneff",
+        "name": "Markus Doneff",
         "teilnahmen": 1,
         "maximums_180": 0,
         "maximums_171": 0,
@@ -1223,7 +1223,7 @@
       },
       {
         "name": "Owen Schmidt",
-        "teilnahmen": 1,
+        "teilnahmen": 2,
         "maximums_180": 0,
         "maximums_171": 0,
         "bestes_leg": 38,
@@ -1318,19 +1318,6 @@
         "maximums_180": 0,
         "maximums_171": 0,
         "bestes_leg": 26,
-        "highfinish": null,
-        "highfinish_anzahl": 0,
-        "siege": 0,
-        "zweite_plaetze": 0,
-        "dritte_plaetze": 0,
-        "podiumsplaetze": 0
-      },
-      {
-        "name": "Schmidt Owen",
-        "teilnahmen": 1,
-        "maximums_180": 0,
-        "maximums_171": 0,
-        "bestes_leg": 39,
         "highfinish": null,
         "highfinish_anzahl": 0,
         "siege": 0,
@@ -2576,7 +2563,7 @@
         "podiumsplaetze": 0
       },
       {
-        "name": "Markus Dorneff",
+        "name": "Markus Doneff",
         "teilnahmen": 1,
         "maximums_180": 0,
         "maximums_171": 0,
@@ -2798,7 +2785,7 @@
       },
       {
         "name": "Owen Schmidt",
-        "teilnahmen": 1,
+        "teilnahmen": 2,
         "maximums_180": 0,
         "maximums_171": 0,
         "bestes_leg": 38,
@@ -2880,19 +2867,6 @@
         "maximums_180": 0,
         "maximums_171": 0,
         "bestes_leg": 26,
-        "highfinish": null,
-        "highfinish_anzahl": 0,
-        "siege": 0,
-        "zweite_plaetze": 0,
-        "dritte_plaetze": 0,
-        "podiumsplaetze": 0
-      },
-      {
-        "name": "Schmidt Owen",
-        "teilnahmen": 1,
-        "maximums_180": 0,
-        "maximums_171": 0,
-        "bestes_leg": 39,
         "highfinish": null,
         "highfinish_anzahl": 0,
         "siege": 0,
@@ -4125,7 +4099,7 @@
         "podiumsplaetze": 0
       },
       {
-        "name": "Markus Dorneff",
+        "name": "Markus Doneff",
         "teilnahmen": 1,
         "maximums_180": 0,
         "maximums_171": 0,
@@ -4386,7 +4360,7 @@
       },
       {
         "name": "Owen Schmidt",
-        "teilnahmen": 1,
+        "teilnahmen": 2,
         "maximums_180": 0,
         "maximums_171": 0,
         "bestes_leg": 38,
@@ -4481,19 +4455,6 @@
         "maximums_180": 0,
         "maximums_171": 0,
         "bestes_leg": 26,
-        "highfinish": null,
-        "highfinish_anzahl": 0,
-        "siege": 0,
-        "zweite_plaetze": 0,
-        "dritte_plaetze": 0,
-        "podiumsplaetze": 0
-      },
-      {
-        "name": "Schmidt Owen",
-        "teilnahmen": 1,
-        "maximums_180": 0,
-        "maximums_171": 0,
-        "bestes_leg": 39,
         "highfinish": null,
         "highfinish_anzahl": 0,
         "siege": 0,
@@ -5791,7 +5752,7 @@
         "podiumsplaetze": 0
       },
       {
-        "name": "Markus Dorneff",
+        "name": "Markus Doneff",
         "teilnahmen": 1,
         "maximums_180": 0,
         "maximums_171": 0,
@@ -5987,7 +5948,7 @@
       },
       {
         "name": "Owen Schmidt",
-        "teilnahmen": 1,
+        "teilnahmen": 2,
         "maximums_180": 0,
         "maximums_171": 0,
         "bestes_leg": 38,
@@ -6069,19 +6030,6 @@
         "maximums_180": 0,
         "maximums_171": 0,
         "bestes_leg": 26,
-        "highfinish": null,
-        "highfinish_anzahl": 0,
-        "siege": 0,
-        "zweite_plaetze": 0,
-        "dritte_plaetze": 0,
-        "podiumsplaetze": 0
-      },
-      {
-        "name": "Schmidt Owen",
-        "teilnahmen": 1,
-        "maximums_180": 0,
-        "maximums_171": 0,
-        "bestes_leg": 39,
         "highfinish": null,
         "highfinish_anzahl": 0,
         "siege": 0,
@@ -7353,7 +7301,7 @@
         "podiumsplaetze": 0
       },
       {
-        "name": "Markus Dorneff",
+        "name": "Markus Doneff",
         "teilnahmen": 1,
         "maximums_180": 0,
         "maximums_171": 0,
@@ -7549,7 +7497,7 @@
       },
       {
         "name": "Owen Schmidt",
-        "teilnahmen": 1,
+        "teilnahmen": 2,
         "maximums_180": 0,
         "maximums_171": 0,
         "bestes_leg": 38,
@@ -7605,19 +7553,6 @@
         "maximums_180": 0,
         "maximums_171": 0,
         "bestes_leg": 26,
-        "highfinish": null,
-        "highfinish_anzahl": 0,
-        "siege": 0,
-        "zweite_plaetze": 0,
-        "dritte_plaetze": 0,
-        "podiumsplaetze": 0
-      },
-      {
-        "name": "Schmidt Owen",
-        "teilnahmen": 1,
-        "maximums_180": 0,
-        "maximums_171": 0,
-        "bestes_leg": 39,
         "highfinish": null,
         "highfinish_anzahl": 0,
         "siege": 0,
@@ -8681,7 +8616,7 @@
         "podiumsplaetze": 0
       },
       {
-        "name": "Markus Dorneff",
+        "name": "Markus Doneff",
         "teilnahmen": 1,
         "maximums_180": 0,
         "maximums_171": 0,
@@ -8968,7 +8903,7 @@
       },
       {
         "name": "Owen Schmidt",
-        "teilnahmen": 1,
+        "teilnahmen": 2,
         "maximums_180": 0,
         "maximums_171": 0,
         "bestes_leg": 38,
@@ -9089,19 +9024,6 @@
         "maximums_180": 0,
         "maximums_171": 0,
         "bestes_leg": 26,
-        "highfinish": null,
-        "highfinish_anzahl": 0,
-        "siege": 0,
-        "zweite_plaetze": 0,
-        "dritte_plaetze": 0,
-        "podiumsplaetze": 0
-      },
-      {
-        "name": "Schmidt Owen",
-        "teilnahmen": 1,
-        "maximums_180": 0,
-        "maximums_171": 0,
-        "bestes_leg": 39,
         "highfinish": null,
         "highfinish_anzahl": 0,
         "siege": 0,
@@ -10451,6 +10373,19 @@
         "podiumsplaetze": 0
       },
       {
+        "name": "Owen Schmidt",
+        "teilnahmen": 2,
+        "maximums_180": 0,
+        "maximums_171": 0,
+        "bestes_leg": 38,
+        "highfinish": null,
+        "highfinish_anzahl": 0,
+        "siege": 0,
+        "zweite_plaetze": 0,
+        "dritte_plaetze": 0,
+        "podiumsplaetze": 0
+      },
+      {
         "name": "Petra Häfner",
         "teilnahmen": 2,
         "maximums_180": 0,
@@ -10789,7 +10724,7 @@
         "podiumsplaetze": 0
       },
       {
-        "name": "Markus Dorneff",
+        "name": "Markus Doneff",
         "teilnahmen": 1,
         "maximums_180": 0,
         "maximums_171": 0,
@@ -10854,37 +10789,11 @@
         "podiumsplaetze": 0
       },
       {
-        "name": "Owen Schmidt",
-        "teilnahmen": 1,
-        "maximums_180": 0,
-        "maximums_171": 0,
-        "bestes_leg": 38,
-        "highfinish": null,
-        "highfinish_anzahl": 0,
-        "siege": 0,
-        "zweite_plaetze": 0,
-        "dritte_plaetze": 0,
-        "podiumsplaetze": 0
-      },
-      {
         "name": "Roland Pöhnlein",
         "teilnahmen": 1,
         "maximums_180": 0,
         "maximums_171": 0,
         "bestes_leg": 23,
-        "highfinish": null,
-        "highfinish_anzahl": 0,
-        "siege": 0,
-        "zweite_plaetze": 0,
-        "dritte_plaetze": 0,
-        "podiumsplaetze": 0
-      },
-      {
-        "name": "Schmidt Owen",
-        "teilnahmen": 1,
-        "maximums_180": 0,
-        "maximums_171": 0,
-        "bestes_leg": 39,
         "highfinish": null,
         "highfinish_anzahl": 0,
         "siege": 0,
@@ -12052,7 +11961,7 @@
         "podiumsplaetze": 0
       },
       {
-        "name": "Markus Dorneff",
+        "name": "Markus Doneff",
         "teilnahmen": 1,
         "maximums_180": 0,
         "maximums_171": 0,
@@ -12235,7 +12144,7 @@
       },
       {
         "name": "Owen Schmidt",
-        "teilnahmen": 1,
+        "teilnahmen": 2,
         "maximums_180": 0,
         "maximums_171": 0,
         "bestes_leg": 38,
@@ -12304,19 +12213,6 @@
         "maximums_180": 0,
         "maximums_171": 0,
         "bestes_leg": 26,
-        "highfinish": null,
-        "highfinish_anzahl": 0,
-        "siege": 0,
-        "zweite_plaetze": 0,
-        "dritte_plaetze": 0,
-        "podiumsplaetze": 0
-      },
-      {
-        "name": "Schmidt Owen",
-        "teilnahmen": 1,
-        "maximums_180": 0,
-        "maximums_171": 0,
-        "bestes_leg": 39,
         "highfinish": null,
         "highfinish_anzahl": 0,
         "siege": 0,
@@ -13510,7 +13406,7 @@
         "podiumsplaetze": 0
       },
       {
-        "name": "Markus Dorneff",
+        "name": "Markus Doneff",
         "teilnahmen": 1,
         "maximums_180": 0,
         "maximums_171": 0,
@@ -13862,7 +13758,7 @@
       },
       {
         "name": "Owen Schmidt",
-        "teilnahmen": 1,
+        "teilnahmen": 2,
         "maximums_180": 0,
         "maximums_171": 0,
         "bestes_leg": 38,
@@ -13889,19 +13785,6 @@
       {
         "name": "Lorenz Seibold",
         "teilnahmen": 3,
-        "maximums_180": 0,
-        "maximums_171": 0,
-        "bestes_leg": 39,
-        "highfinish": null,
-        "highfinish_anzahl": 0,
-        "siege": 0,
-        "zweite_plaetze": 0,
-        "dritte_plaetze": 0,
-        "podiumsplaetze": 0
-      },
-      {
-        "name": "Schmidt Owen",
-        "teilnahmen": 1,
         "maximums_180": 0,
         "maximums_171": 0,
         "bestes_leg": 39,
